@@ -1,0 +1,32 @@
+@media not screen and (max-height: 720px) and (min-width: 800px){
+body{
+    background-color: #7fa1ff;
+}    
+}
+
+
+@media screen and (max-width: 1800px) and  (orientation: landscape) {
+body{
+    background-color: #fb7fff;
+}    
+}
+
+
+@media screen and (max-width: 720px) and  (min-height: 800px) {
+body{
+    background-color: #ff927f;
+}    
+}
+ 
+
+
+
+/* 3 media:  
+Uno para pantallas con un ancho de 700px y un alto de 800 
++ Para pantallas con orientacion  landscape y un ancho maximo de 1800px
++  Y uno que no se aplique en pantallas con 720 x 800px*/
+
+/*se puede agregar varias condiciones en una sola liena con un coma screen, print y all
+Not es negar uwu, hace que tenga restricciones al momento de adaptar el viewport
+aspect-ratio  aparte de que es por fraciones... Es para las proporciones de las pantallas.16/9 son las proporciones...
+Buscar una tabla al respecto */

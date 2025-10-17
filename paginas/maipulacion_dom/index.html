@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1></h1>
+        <img src="" alt="">
+        <nav class="menu">
+             <a href="../../inicio/index.html">inicio</a>
+            <a href="index.html">Manipulacion DOM</a>
+            <a href="../../paginas/media_queris/querys.html">Media Querys</a>
+            <a href="../../paginas/bitacora2/index.html">Tipografias</a>
+            <a href="../../paginas/flex/prasssss/index.html">Flex</a>
+           
+        </nav>
+    </header>
+
+
+
+    <main>
+<div class="contenedor">
+   
+        <p id="texto" class="texto" onclick="cambiarTexto()">Hi, let's hope it works!</p>
+          <input type="button" value="Cambiar texto" onclick="cambiarTexto()">
+   
+        <div class= "elemento">
+            <img id="sideeye" src="/recur/img/side eye 1.png" alt="">
+            <input type="button" value="Bombastic Side-eye" onclick="cambiarImg()">
+        </div>
+    <!--
+        <div>
+            <input type="button" value="press here" onclick="">
+             </div>
+   -->
+        <div id="cuadro" class="cuadro" width="200px">
+            <p>Cambia el color :o</p>
+            <input type="button" value="Otro color" onclick="cambiarColor()">
+        </div>
+        
+        <div>
+
+
+        </div>
+     
+
+    </div>
+</main>
+<script>
+    
+let variable;
+const constante = true;
+let click = false;
+
+
+
+
+
+
+
+function cambiarTexto() {
+            //en java el "===" sirve para preguntar si lo que estan en la variable es igual al suiqiente dato
+            if (click === false) {texto = "Hi, I don't know what I'm doing"
+              //s  variable = document.getElementById("texto").textContent; //aqui se guarda el texto anterior
+                document.getElementById("texto").textContent = texto;   // se modifica y asigna el nuevo
+                click = true;
+            } else {
+                texto = document.getElementById("texto").textContent;
+                document.getElementById("texto").textContent = "Hi, I hope it works";
+                click = false;
+            }
+            console.log(click);
+        }
+
+function cambiarImg() {
+           
+            if (click === false) {
+                document.getElementById("sideeye").src = "recur/img/side eye 2.png";   
+                click = true;
+            } else {
+                document.getElementById("sideeye").src = "recur/img/side eye 1.png";
+                click = false;
+            }
+            console.log(click);
+        }
+        
+        function cambiarColor() {
+          document.getElementById("cuadro").style.backgroundColor = "blue"; 
+        
+            console.log(click);   
+        }
+        
+    
+</script>
+</body>
+
+</html>
